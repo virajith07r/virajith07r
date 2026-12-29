@@ -1,16 +1,13 @@
-## Hi there 👋
+# hey, I'm Virajith 👋
 
-<!--
-**virajith07r/virajith07r** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+first-year engineering student, figuring out code one small project at a time.
 
-Here are some ideas to get you started:
+- currently learning **C** and poking around with **AI** basics
+- building tiny things to practise — some work, some teach me why they don't
+- into programming, AI, and making stuff that's actually useful
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## right now I'm
+- getting comfortable with C fundamentals
+- trying beginner AI projects
+
+> just getting started. this page will get better as I do.
